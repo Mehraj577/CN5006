@@ -15,7 +15,7 @@ var EmpSalary = 50000;
 //Calling the function
 EmployeeInfo(EmpName, EmpSalary); 
 // Add this for Second Exercise
-const EmpSkills= (JavaScript,"Mehraj", "Group 5")=> {
+const EmpSkills= (JavaScript,"Mehraj", "CN5005")=> {
     console.log("U2923584"+ Mehraj+ "Expert in "+ JavaScript)
     console.Log("Group 5", LabGrp)
 }
